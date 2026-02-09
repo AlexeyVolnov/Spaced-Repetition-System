@@ -1,0 +1,66 @@
+
+.app[class*='dark'] {
+    // === БАЗОВЫЕ ЦВЕТА ===
+    --color-bg: #383a3d;           // Основной фон (тёмно-серый)
+    --color-bg-alt: #2d2f32;       // Альтернативный фон (ещё темнее)
+    --color-surface: #424447;      // Поверхности (карточки, панели)
+
+    // === АКЦЕНТНЫЕ ЦВЕТА (производные от фона) ===
+    --color-primary: #5d6166;      // Акцентный (светлее фона на 25%)
+    --color-secondary: #4a4d51;    // Вторичный акцент
+    --color-accent: #6e7175;       // Яркий акцент (для ховеров)
+
+    // === ТЕКСТ ===
+    --color-text-primary: #f0f0f0;   // Основной текст (почти белый)
+    --color-text-secondary: #c8c8c8; // Вторичный текст
+    --color-text-muted: #a0a0a0;     // Нейтральный/выключенный текст
+    --color-text-inverse: #383a3d;   // Текст на светлом фоне
+
+    // === ГРАНИЦЫ И РАЗДЕЛИТЕЛИ ===
+    --color-border: #4d4f52;       // Основные границы
+    --color-border-light: #3e4043;  // Светлые границы
+    --color-border-dark: #2a2c2e;   // Тёмные границы
+    --color-divider: #4a4c4f;      // Разделители
+
+    // === СОСТОЯНИЯ ===
+    --color-success: #5a7d5a;      // Успех (приглушённый зелёный)
+    --color-warning: #8a7d5a;      // Предупреждение (приглушённый жёлтый)
+    --color-error: #8a5a5a;        // Ошибка (приглушённый красный)
+    --color-info: #5a7d8a;         // Информация (приглушённый синий)
+
+    // === КОМПОНЕНТЫ ===
+    --color-header-bg: #2d2f32;    // Хедер (темнее основного)
+    --color-sidebar-bg: #323437;   // Сайдбар (средний между bg и bg-alt)
+    --color-footer-bg: #2d2f32;    // Футер как хедер
+
+    // === КНОПКИ ===
+    --color-button-primary-bg: #5d6166;     // Основная кнопка
+    --color-button-primary-text: #ffffff;
+    --color-button-primary-hover: #6e7175;  // Ховер
+
+    --color-button-secondary-bg: #424447;   // Вторичная кнопка
+    --color-button-secondary-text: #f0f0f0;
+    --color-button-secondary-hover: #4a4d51;
+
+    --color-button-text-bg: transparent;    // Текстовая кнопка
+    --color-button-text-text: #c8c8c8;
+    --color-button-text-hover: #424447;
+
+    // === ИНПУТЫ И ФОРМЫ ===
+    --color-input-bg: #424447;
+    --color-input-border: #4d4f52;
+    --color-input-text: #f0f0f0;
+    --color-input-placeholder: #a0a0a0;
+    --color-input-focus: #5d6166;
+
+    // === ТЕНИ (для глубины) ===
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.2);
+    --shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+
+
+    --color-LanguageSwither-text: rgb(238, 237, 237);
+    --color-LanguageSwither-background: #4e4e4e;
+    --color-LanguageSwither-border: rgba(108, 108, 108, 0.5);
+}

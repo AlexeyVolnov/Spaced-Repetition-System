@@ -1,0 +1,6 @@
+@function adaptiv($pcSize, $mobSize, $maxWidth: 1920, $minWidth: 320) {
+  $addSize: $pcSize - $mobSize;
+  $maxWidth: $maxWidth - 320;
+  $font-size: calc(#{$mobSize + px} + #{$addSize} * ((100vw - #{$minWidth + px}) / #{$maxWidth}));
+  @return clamp(#{$mobSize + px}, $font-size, #{$pcSize + px})
+}

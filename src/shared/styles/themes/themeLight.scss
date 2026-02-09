@@ -1,0 +1,43 @@
+
+.app[class*='light'] {
+    // === ЦВЕТА ===
+    --color-primary: #3b82f6;      // Синий (акцент)
+    --color-secondary: #8b5cf6;    // Фиолетовый (вторичный акцент)
+
+    // Фоны
+    --color-bg: #ffffff;           // Основной фон
+    --color-bg-alt: #f8fafc;       // Альтернативный фон (карточки)
+    --color-surface: #ffffff;      // Поверхности
+
+    // Текст
+    --color-text-primary: #1e293b;   // Основной текст
+    --color-text-secondary: #64748b; // Вторичный текст
+    --color-text-muted: #94a3b8;     // Нейтральный текст
+
+    // Границы
+    --color-border: #e2e8f0;
+    --color-border-light: #f1f5f9;
+
+    // Состояния
+    --color-success: #10b981;      // Успех
+    --color-warning: #f59e0b;      // Предупреждение
+    --color-error: #ef4444;        // Ошибка
+    --color-info: #3b82f6;         // Информация
+
+    // Компоненты
+    --color-header-bg: var(--color-bg);
+    --color-sidebar-bg: var(--color-bg-alt);
+    --color-footer-bg: var(--color-bg-alt);
+
+    // Кнопки
+    --color-button-primary-bg: var(--color-primary);
+    --color-button-primary-text: #ffffff;
+    --color-button-secondary-bg: #f1f5f9;
+    --color-button-secondary-text: var(--color-text-primary);
+
+
+
+    --color-LanguageSwither-text: #4b5a72;
+    --color-LanguageSwither-background: rgba(134, 131, 131, 0.14);
+    --color-LanguageSwither-border: #d4d4d4;
+}

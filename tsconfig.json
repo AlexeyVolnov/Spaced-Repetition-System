@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "rootDir": "./",
+    "target": "ES5",
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "outDir": "./dist",
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "strictNullChecks": true,
+    "resolveJsonModule": true,
+    "baseUrl": "./src",
+    "inlineSourceMap": true,
+    "downlevelIteration": true,
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
+  },
+  "include": ["./src/**/*","**/*.d.ts"],
+  "exclude": ["node_modules","dist"]
+}

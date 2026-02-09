@@ -1,0 +1,43 @@
+.app[class*='pastel'] {
+  // === ЦВЕТА ===
+  --color-primary: #7dd3fc;      // Пастельно-голубой
+  --color-secondary: #c4b5fd;    // Пастельно-фиолетовый
+
+  // Фоны
+  --color-bg: #b2daef;           // Очень светлый голубой
+  --color-bg-alt: #fefce8;       // Светло-жёлтый
+  --color-surface: #ffffff;
+
+  // Текст
+  --color-text-primary: #1e293b;
+  --color-text-secondary: #64748b;
+  --color-text-muted: #94a3b8;
+
+  // Границы
+  --color-border: #bae6fd;
+  --color-border-light: #e0f2fe;
+
+  // Состояния
+  --color-success: #86efac;
+  --color-warning: #fde68a;
+  --color-error: #fca5a5;
+  --color-info: #7dd3fc;
+
+  // Компоненты
+  --color-header-bg: linear-gradient(135deg, #7dd3fc 0%, #c4b5fd 100%);
+  --color-sidebar-bg: #fefce8;
+  --color-footer-bg: #f0f9ff;
+
+  // Кнопки
+  --color-button-primary-bg: linear-gradient(135deg, #7dd3fc 0%, #c4b5fd 100%);
+  --color-button-primary-text: #1e293b;
+  --color-button-secondary-bg: #ffffff;
+  --color-button-secondary-text: var(--color-text-primary);
+
+
+
+
+  --color-LanguageSwither-text: #242424;
+  --color-LanguageSwither-background: #7dd3fc;
+  --color-LanguageSwither-border: rgba(203, 236, 252, 0.7);
+}

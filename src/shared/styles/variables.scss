@@ -1,0 +1,16 @@
+@use '@/shared/styles/mixins' as adaptiv;
+:root{
+  --font--size--base: #{adaptiv.adaptiv(16,12)};
+  --font--size--title: #{adaptiv.adaptiv(32,20)};
+  --font--size--subtitle: #{adaptiv.adaptiv(24,16)};
+  --font--size--text: #{adaptiv.adaptiv(16,12)};
+  --font--family--base: 'Consolas', sans-serif;
+  --font--line--height--base: 16px;
+
+
+   //--Blocks
+  --header--height: 80px;
+  --sidebar--width: #{adaptiv.adaptiv(400,200)};
+  --sidebar--width-collapsed: #{adaptiv.adaptiv(60,40)};
+
+}
