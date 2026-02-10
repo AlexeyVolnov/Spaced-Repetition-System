@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Солнце (частично скрыто) -->
+    <circle cx="12" cy="12" r="5" fill="#FFE5B4" stroke="#FFD1A9" opacity="0.7"/>
+
+    <!-- Луна (перекрывающая часть солнца) -->
+    <path d="M16 12a4 4 0 0 1-4 4 4 4 0 0 1 0-8 4 4 0 0 1 4 4z" fill="#B5B8FF" stroke="#9A9EE6"/>
+
+    <!-- Тонкий контур объединения -->
+    <path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z" fill="none" stroke="#D0B8FF" stroke-dasharray="2,2"/>
+</svg>

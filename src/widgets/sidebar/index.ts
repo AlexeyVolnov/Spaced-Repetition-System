@@ -1,3 +1,3 @@
-import Sidebar from '@/widgets/sidebar/ui/Sidebar';
+import Sidebar from '@/widgets/Sidebar/ui/Sidebar';
 
 export default Sidebar

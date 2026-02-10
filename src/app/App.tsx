@@ -1,11 +1,16 @@
 import React, {FC} from 'react';
 import '@/app/styles/App.scss';
+import ThemeProvider from '@/providers/ThemeProvider/ui/ThemeProvider';
+import MainPage from '@/pages/MainPage/MainPage';
 
 
 const App: FC = () => {
+
     return (
-      <div></div>
-    )
+      <ThemeProvider classes={'app'}>
+        <MainPage/>
+      </ThemeProvider>
+    );
   }
 ;
 

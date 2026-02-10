@@ -1,0 +1,12 @@
+.toggleTheme {
+  max-width: fit-content;
+  color: var(--primary--color);
+
+  button {
+    cursor: pointer;
+    outline: none;
+    border: none;
+    background-color: inherit;
+  }
+}
+

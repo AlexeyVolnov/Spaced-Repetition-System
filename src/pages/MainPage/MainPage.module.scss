@@ -1,0 +1,6 @@
+.mainPage{
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  grid-template-rows: 70px 1fr 35px;
+  height: 100vh;
+}
