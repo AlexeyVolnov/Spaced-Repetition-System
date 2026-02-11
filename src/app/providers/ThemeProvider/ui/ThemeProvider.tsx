@@ -1,5 +1,6 @@
 import {FC, ReactNode, useCallback, useMemo, useState} from 'react';
 import ThemeContext, {EnumThemes} from '@/providers/ThemeProvider/ThemeContext';
+import {cl} from '@/shared/utils/classNames';
 
 interface IThemeProviderProps {
   children: ReactNode;
@@ -22,7 +23,7 @@ const ThemeProvider: FC<IThemeProviderProps> = ({children, classes}) => {
   return (
     <ThemeContext
       value={defaultProps}>
-      <div className={classes}>
+      <div className={cl(classes || 'themeContainer',{},[theme])}>
         {children}
       </div>
     </ThemeContext>
