@@ -1,5 +1,5 @@
 .header {
-  background-color: #e8e8e8;
+  background-color: var(--color-bg-primary);
   height: 100%;
   grid-column: 1/-1;
   display: flex;
@@ -8,6 +8,13 @@
   padding: 0 15px;
 
   .leftContent {
+
+    .title {
+      font-size: 18px;
+      font-weight: 500;
+      text-shadow: 1px 1px 10px var(--color-text-tertiary);
+      color: var(--color-text-primary);
+    }
   }
 
   .rightContent {

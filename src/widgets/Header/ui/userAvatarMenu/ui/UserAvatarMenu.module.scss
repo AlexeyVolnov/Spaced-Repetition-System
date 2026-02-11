@@ -12,12 +12,12 @@
     .userFIO {
       font-weight: 700;
       font-size: 14px;
-      color: rgba(29, 29, 29, 0.89);
+      color:var(--color-text-primary);
     }
 
     .userEmail {
       font-size: 12px;
-      color: rgba(69, 69, 69, 0.68);
+      color: var(--color-text-secondary);
     }
   }
 }

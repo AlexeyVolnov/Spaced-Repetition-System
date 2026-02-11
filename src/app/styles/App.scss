@@ -4,4 +4,9 @@
 
 @use '@/shared/styles/themes/themeDark';
 @use '@/shared/styles/themes/themeLight';
-@use '@/shared/styles/themes/themePastel';
+
+
+*{
+  box-sizing: border-box;
+  font-family: "Verdana",sans-serif;
+}

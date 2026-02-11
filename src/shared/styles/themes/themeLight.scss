@@ -1,43 +1,89 @@
+.app[data-theme="light"] {
+    // Основные акценты
+    --color-primary: #0c66e4;        // Ярко-синий (Jira новый)
+    --color-primary-light: #e9f2ff;  // Светло-синий для фона
+    --color-primary-dark: #0052cc;   // Темно-синий (hover/active)
 
-.app[class*='light'] {
-    // === ЦВЕТА ===
-    --color-primary: #3b82f6;      // Синий (акцент)
-    --color-secondary: #8b5cf6;    // Фиолетовый (вторичный акцент)
+    --color-secondary: #6b47d8;      // Фиолетовый
+    --color-secondary-light: #f0e9ff;
+    --color-secondary-dark: #4f2d9e;
+
+    --color-tertiary: #00b8d9;       // Бирюзовый (третичный)
+    --color-tertiary-light: #e6fcff;
+    --color-tertiary-dark: #008da6;
+
+    // Акцентные цвета (уведомления, статусы)
+    --color-success: #22a06b;        // Зеленый
+    --color-success-light: #e3f1e6;
+    --color-success-dark: #1a7f55;
+
+    --color-warning: #f5b041;        // Оранжевый
+    --color-warning-light: #fff3e0;
+    --color-warning-dark: #c67c1e;
+
+    --color-error: #c9372c;          // Красный
+    --color-error-light: #ffebe6;
+    --color-error-dark: #ae2a1f;
+
+    --color-info: #3b7fc4;          // Голубой
+    --color-info-light: #e6f0ff;
+    --color-info-dark: #2c6199;
 
     // Фоны
-    --color-bg: #ffffff;           // Основной фон
-    --color-bg-alt: #f8fafc;       // Альтернативный фон (карточки)
-    --color-surface: #ffffff;      // Поверхности
+    --color-bg-primary: #ffffff;     // Основной фон
+    --color-bg-secondary: #f7f8f9;   // Вторичный фон (сайдбар)
+    --color-bg-tertiary: #f1f2f4;    // Третичный фон (хедер таблиц)
+    --color-bg-elevated: #ffffff;    // Карточки, модалки
+    --color-bg-input: #ffffff;       // Поля ввода
+    --color-bg-tooltip: #1e1e1e;    // Тулупы
+
+    // Поверхности
+    --color-surface: #ffffff;        // Карточки, панели
+    --color-surface-hover: #f1f2f4;  // Ховер карточек
+    --color-surface-active: #e9e9ed; // Активное состояние
+    --color-surface-selected: #e9f2ff; // Выделенный элемент
+
+    // Границы и разделители
+    --color-border: #e1e4e8;         // Основные границы
+    --color-border-light: #eceef0;   // Светлые границы
+    --color-border-strong: #b3b9c4;  // Темные границы
+    --color-border-focus: #0c66e4;   // Фокус инпутов
 
     // Текст
-    --color-text-primary: #1e293b;   // Основной текст
-    --color-text-secondary: #64748b; // Вторичный текст
-    --color-text-muted: #94a3b8;     // Нейтральный текст
-
-    // Границы
-    --color-border: #e2e8f0;
-    --color-border-light: #f1f5f9;
-
-    // Состояния
-    --color-success: #10b981;      // Успех
-    --color-warning: #f59e0b;      // Предупреждение
-    --color-error: #ef4444;        // Ошибка
-    --color-info: #3b82f6;         // Информация
-
-    // Компоненты
-    --color-header-bg: var(--color-bg);
-    --color-sidebar-bg: var(--color-bg-alt);
-    --color-footer-bg: var(--color-bg-alt);
+    --color-text-primary: #172b4d;   // Основной текст
+    --color-text-secondary: #5e6c84; // Вторичный текст
+    --color-text-tertiary: #7a869a;  // Третичный текст (подписи)
+    --color-text-disabled: #a1abb8;  // Неактивный текст
+    --color-text-inverse: #ffffff;   // Текст на темном фоне
+    --color-text-link: #0c66e4;      // Ссылки
 
     // Кнопки
-    --color-button-primary-bg: var(--color-primary);
-    --color-button-primary-text: #ffffff;
-    --color-button-secondary-bg: #f1f5f9;
-    --color-button-secondary-text: var(--color-text-primary);
+    --color-button-primary: #0c66e4;
+    --color-button-primary-hover: #0055b3;
+    --color-button-primary-active: #004999;
 
+    --color-button-secondary: #f1f2f4;
+    --color-button-secondary-hover: #e9e9ed;
+    --color-button-secondary-active: #dfe1e6;
 
+    --color-button-danger: #c9372c;
+    --color-button-danger-hover: #ae2a1f;
 
-    --color-LanguageSwither-text: #4b5a72;
-    --color-LanguageSwither-background: rgba(134, 131, 131, 0.14);
-    --color-LanguageSwither-border: #d4d4d4;
+    // Тени
+    --shadow-sm: 0 1px 3px rgba(9, 30, 66, 0.13);
+    --shadow-md: 0 4px 8px rgba(9, 30, 66, 0.1);
+    --shadow-lg: 0 8px 16px rgba(9, 30, 66, 0.08);
+    --shadow-elevated: 0 12px 24px rgba(9, 30, 66, 0.12);
+
+    // Анимация
+    --transition-fast: 0.15s ease;
+    --transition-base: 0.2s ease;
+    --transition-slow: 0.3s ease;
+
+    // Скругления
+    --radius-sm: 3px;
+    --radius-md: 5px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+    --radius-full: 9999px;
 }

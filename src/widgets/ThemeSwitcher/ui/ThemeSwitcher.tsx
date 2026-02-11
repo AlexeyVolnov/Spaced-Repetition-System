@@ -3,9 +3,7 @@ import s from './ThemeSwitcher.module.scss';
 import {cl} from '@/shared/utils/classNames';
 import IconDark from '@/shared/assets/icons/theme-dark.svg';
 import IconLight from '@/shared/assets/icons/theme-light.svg';
-import IconPastel from '@/shared/assets/icons/theme-pastel.svg';
-import {useTheme} from '@/providers/ThemeProvider/useTheme';
-import {EnumThemes} from '@/providers/ThemeProvider/ThemeContext';
+import {EnumThemes, useTheme} from '@/shared/lib/theme';
 
 
 const ThemeSwitcher: FC = () => {
@@ -20,22 +18,19 @@ const ThemeSwitcher: FC = () => {
   let theme;
   switch (themeApp) {
     case EnumThemes.DARK: {
-      Icon = IconDark;
-      theme = EnumThemes.LIGHT;
-      break;
-    }
-    case EnumThemes.LIGHT: {
       Icon = IconLight;
-      theme = EnumThemes.PASTEL;
-      break;
-    }
-    case EnumThemes.PASTEL: {
-      Icon = IconPastel;
-      theme = EnumThemes.DARK;
-      break;
-    }
-    default:
       theme = EnumThemes.LIGHT;
+      break;
+    }
+    case EnumThemes.LIGHT:{
+      Icon = IconDark;
+      theme = EnumThemes.DARK;
+    }
+    break;
+    default:{
+      Icon = IconDark;
+      theme = EnumThemes.DARK;
+    }
   }
   const onClickThemeSwitcher = () => toggleThemeApp(theme);
   return (
@@ -43,7 +38,7 @@ const ThemeSwitcher: FC = () => {
       className={cl(s.toggleTheme)}
       onClick={onClickThemeSwitcher}
     >
-      <button>
+      <button className={s.themeSwitcher}>
         {<Icon {...iconSettings}/>}
       </button>
     </div>

@@ -1,12 +1,12 @@
 .toggleTheme {
   max-width: fit-content;
-  color: var(--primary--color);
+  color: var(--color-text-secondary);
 
-  button {
+  .themeSwitcher {
     cursor: pointer;
     outline: none;
     border: none;
-    background-color: inherit;
+    background-color: transparent;
   }
 }
 

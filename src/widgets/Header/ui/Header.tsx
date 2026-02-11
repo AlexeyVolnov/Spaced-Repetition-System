@@ -9,7 +9,9 @@ interface IHeaderProps {
 const Header: FC<IHeaderProps> = ({}) => {
   return (
     <div className={s.header}>
-      <div className={s.leftContent}></div>
+      <div className={s.leftContent}>
+        <p className={s.title}>Spaced Repetition System</p>
+      </div>
       <div className={s.rightContent}>
         <ThemeSwitcher/>
         <UserAvatarMenu/>
