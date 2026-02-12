@@ -10,8 +10,9 @@
 
    //--Blocks
   --header--height: 80px;
-  --sidebar--width: #{adaptiv.adaptiv(400,200)};
-  --sidebar--width-collapsed: #{adaptiv.adaptiv(60,40)};
+  --sidebar--width: #{adaptiv.adaptiv(370,200)};
+  --sidebar--width-collapsed: #{adaptiv.adaptiv(80,60)};
+
 
 
   // Состояния задач (Jira стиль)
@@ -40,6 +41,7 @@
   --gradient-success: linear-gradient(135deg, #22a06b 0%, #4bce97 100%);
   --gradient-warning: linear-gradient(135deg, #f5b041 0%, #f8c25f 100%);
 
+
   // Типографика
   --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
   --font-size-xs: 11px;
@@ -66,6 +68,28 @@
   --z-index-modal: 1050;
   --z-index-popover: 1060;
   --z-index-tooltip: 1070;
+
+
+  // Анимация
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
+
+  // Скругления
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  @keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+
+
 }
 
 // Темная версия градиентов
@@ -74,3 +98,6 @@
   --gradient-success: linear-gradient(135deg, #4bce97 0%, #6cc9d4 100%);
   --gradient-warning: linear-gradient(135deg, #f8c25f 0%, #f87462 100%);
 }
+
+
+
