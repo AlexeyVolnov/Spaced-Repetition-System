@@ -1,6 +1,6 @@
 import {FC, SVGProps} from 'react';
 
-export interface ICategoryTasks{
+export interface ICategoryTasks {
   id: string;
   countTasks: number;
   icon: FC<SVGProps<SVGSVGElement>> | string;
@@ -11,9 +11,8 @@ export interface ICategoryTasks{
   completed: boolean;
 }
 
-export interface ITask{
+export interface ITask {
   id: string;
-  icon: FC<SVGProps<SVGSVGElement>> | null;
   name: string;
   description: string;
   tags: string[];

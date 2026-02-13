@@ -1,6 +1,6 @@
 import type {FC} from 'react';
 import s from './UserAvatarMenu.module.scss';
-import UserAvatarCircle from '@/widgets/UserAvatarCircle';
+import UserAvatarCircle from '@/shared/ui/UserAvatarCircle';
 
 interface IUserAvatarMenuProps {
 }

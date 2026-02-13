@@ -21,4 +21,4 @@ export const MOCK_tags: ITag[] = [
     color: '🟣',
     counter: 5,
   },
-]
+];

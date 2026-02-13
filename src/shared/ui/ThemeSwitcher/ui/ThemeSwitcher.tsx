@@ -22,12 +22,12 @@ const ThemeSwitcher: FC = () => {
       theme = EnumThemes.LIGHT;
       break;
     }
-    case EnumThemes.LIGHT:{
+    case EnumThemes.LIGHT: {
       Icon = IconDark;
       theme = EnumThemes.DARK;
     }
-    break;
-    default:{
+      break;
+    default: {
       Icon = IconDark;
       theme = EnumThemes.DARK;
     }

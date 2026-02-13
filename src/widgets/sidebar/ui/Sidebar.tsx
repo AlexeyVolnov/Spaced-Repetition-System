@@ -1,4 +1,4 @@
-import {FC, SVGProps, useState} from 'react';
+import {FC, useState} from 'react';
 import s from './Sidebar.module.scss';
 import {IoMdArrowDropright} from 'react-icons/io';
 import {MOCK_tags} from '@/entities/Tag/';
@@ -6,20 +6,21 @@ import {MOCK_tasksCategories} from '@/entities/task';
 import {LuArrowLeftFromLine, LuArrowRightFromLine} from 'react-icons/lu';
 import {cl} from '@/shared/utils/classNames';
 import {FiPlus} from 'react-icons/fi';
+import ExpandCategory from '@/features/ExpandCategory/ui/ExpandCategory';
 
 interface ISidebarProps {
 }
 
 const Sidebar: FC<ISidebarProps> = ({}) => {
-  const [toggle, setToggle] = useState(false);
-  const [minimizeSidebarToggle, setMinimizeSidebarToggle] = useState(true);
-  const countTasks = MOCK_tasksCategories.reduce((acc,category)=>category.tasks.length+acc,0)
+
+  const [minimizeSidebarToggle, setMinimizeSidebarToggle] = useState(false);
+  const countTasks = MOCK_tasksCategories.reduce((acc, category) => category.tasks.length + acc, 0);
+
   const minimizeSidebarHandler = () => {
     setMinimizeSidebarToggle(!minimizeSidebarToggle);
   };
 
-//TODO: подумать над тем разбить ли эти вещи ведь rerender идет каждый раз,
-// а если разобью как красиво потом подружить их с router
+
   return (
     <div className={cl(s.sidebar, {[s.minimizeSidebar]: minimizeSidebarToggle})}>
       <div className={s.sidebarContent}>
@@ -35,11 +36,8 @@ const Sidebar: FC<ISidebarProps> = ({}) => {
           </div>
         </div>
         {MOCK_tasksCategories.length && <ul className={s.CategoriesTasks}>
-          {MOCK_tasksCategories.map(({tasks, icon, name, id}) =>
-            //TODO: сделать раскрытие списка каскадное
-            <li key={id}><IoMdArrowDropright/>
-              <p>{(typeof icon === 'string' && icon)} <span>{name} ({tasks.length})</span></p>
-            </li>,
+          {MOCK_tasksCategories.map((category) =>
+            <ExpandCategory category={category} key={category.id}/>,
           )}
         </ul>}
         <ul className={s.Settings}>
@@ -66,14 +64,14 @@ const Sidebar: FC<ISidebarProps> = ({}) => {
         </ul>}
       </div>
       <div className={s.footer}>
-          <p>
-            <span>Синхронизировано:</span>
-            <span>{new Date().toLocaleTimeString()}</span>
-          </p>
-          <p>
-            <span>Задач на сегодня:</span>
-            <span>{countTasks}</span>
-          </p>
+        <p>
+          <span>Синхронизировано:</span>
+          <span>{new Date().toLocaleTimeString()}</span>
+        </p>
+        <p>
+          <span>Задач на сегодня:</span>
+          <span>{countTasks}</span>
+        </p>
       </div>
     </div>
   );

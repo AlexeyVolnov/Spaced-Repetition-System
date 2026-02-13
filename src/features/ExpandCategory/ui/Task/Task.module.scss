@@ -1,0 +1,28 @@
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 7px;
+  transition: color .1s ease;
+
+  &:hover {
+    color: var(--color-secondary);
+    transition: color .1s ease;
+  }
+
+  .additional {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+  }
+}
+
+.task.completed {
+  .icon {
+    color: var(--color-success);
+  }
+
+  .settings {
+    color: var(--color-success);
+  }
+}

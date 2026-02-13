@@ -5,6 +5,6 @@ export enum EnumThemes {
 
 
 export interface IThemesContext {
-  themeApp:EnumThemes
-  toggleThemeApp: (theme:EnumThemes) => void
+  themeApp: EnumThemes;
+  toggleThemeApp: (theme: EnumThemes) => void;
 }

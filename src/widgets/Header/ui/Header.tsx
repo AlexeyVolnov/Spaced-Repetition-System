@@ -1,6 +1,6 @@
 import type {FC} from 'react';
 import s from './Header.module.scss';
-import {ThemeSwitcher} from '@/widgets/ThemeSwitcher';
+import {ThemeSwitcher} from '@/shared/ui/ThemeSwitcher';
 import UserAvatarMenu from './userAvatarMenu';
 
 interface IHeaderProps {

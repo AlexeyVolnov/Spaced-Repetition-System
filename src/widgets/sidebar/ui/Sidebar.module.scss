@@ -19,6 +19,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      margin-bottom: 20px;
 
       .createTask {
         display: flex;
@@ -49,7 +50,7 @@
       }
     }
 
-    ul {
+    .Settings, .Statistics, .Tags {
       margin-top: 15px;
 
       li {
@@ -63,6 +64,12 @@
           transition: color .1s ease-in-out;
         }
       }
+    }
+
+    .CategoriesTasks {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
 
@@ -107,23 +114,26 @@
       margin-top: 30px;
       flex-direction: column;
       gap: 5px;
-      li{
+
+      li {
         transition: scale .3s ease;
 
-        &:hover{
+        &:hover {
           scale: 1.1;
           transition: scale .3s ease;
         }
 
-        p{
+        p {
           font-size: 22px;
-          span{
+
+          span {
             display: none;
           }
         }
       }
     }
   }
+
   .footer {
     padding: 5px;
     justify-content: center;
@@ -134,7 +144,7 @@
     flex-direction: column;
 
 
-    p span:nth-child(1){
+    p span:nth-child(1) {
       display: none;
     }
   }
