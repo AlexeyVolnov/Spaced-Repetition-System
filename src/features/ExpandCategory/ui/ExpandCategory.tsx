@@ -4,6 +4,8 @@ import {ICategoryTasks, ITask} from '@/entities/task';
 import {IoMdArrowDropright} from 'react-icons/io';
 import Task from '@/features/ExpandCategory/ui/Task/Task';
 import {cl} from '@/shared/utils/classNames';
+import {Link} from 'react-router';
+import {Paths} from '@/shared/config/routes';
 
 interface IExpandCategoryProps {
   category: ICategoryTasks;
@@ -24,21 +26,27 @@ const ExpandCategory: FC<IExpandCategoryProps> = ({category}) => {
 
   return (
     <li className={cl(s.category, {[s.expanded]: isExpanded})} onClick={expandCategoryHandler} key={id}>
-      <div className={s.categoryHead}>
-        <IoMdArrowDropright className={s.arrowIcon} style={{transform: isExpanded ? 'rotate(90deg)' : 'rotate(0deg)'}}/>
-        <p>{(typeof icon === 'string' && icon)} <span>{name} ({tasks.length})</span></p>
-      </div>
+      <Link to={!isExpanded && Paths.viewTasksByCategory.replace(':CategoryName', name) || Paths.root}>
+        <div className={s.categoryHead}>
+          <IoMdArrowDropright
+            className={s.arrowIcon}
+            style={{transform: isExpanded ? 'rotate(90deg)' : 'rotate(0deg)'}}/>
+          <p>{(typeof icon === 'string' && icon)} <span>{name} ({tasks.length})</span></p>
+        </div>
+      </Link>
 
       {isExpanded && (
         <ul className={s.tasks}>
           {tasks.map((task) => (
-            <Task
+            <Link
               key={task.id}
               onClick={(e) => {
                 e.stopPropagation();
                 handleTaskClick(task);
               }}
-              task={task}/>
+              to={Paths.editTask.replace(':idTask', task.id)}>
+              <Task task={task}/>
+            </Link>
           ))}
         </ul>
       )}

@@ -122,6 +122,15 @@ export const MOCK_tasksCategories: ICategoryTasks[] = [
         endDate: new Date('2024-01-21'),
         completed: false,
       },
+      {
+        id: 'task-11',
+        name: 'Научить танюху шить',
+        description: 'круто шьем',
+        tags: ['шитье'],
+        completed: false,
+        createdDate: new Date('2024-01-16'),
+        endDate: null,
+      }
     ],
   },
   {
@@ -209,4 +218,51 @@ export const MOCK_tasksCategories: ICategoryTasks[] = [
       },
     ],
   },
+  {
+    id: 'ребенок',
+    countTasks: 5,
+    icon: '👶',
+    name: 'ребенок',
+    description: 'ребенок',
+    createdDate: new Date('2024-01-01'),
+    completed: false,
+    tasks: [
+      {
+        id: 'task-14',
+        name: 'покормить',
+        description: 'Налоговая, срок до пятницы',
+        tags: ['финансы', 'срочно'],
+        createdDate: new Date('2024-01-10'),
+        endDate: new Date('2024-01-26'),
+        completed: false,
+      },
+      {
+        id: 'task-15',
+        name: 'покакать',
+        description: 'Продлить на следующий месяц',
+        tags: ['документы'],
+        createdDate: new Date('2024-01-12'),
+        endDate: new Date('2024-01-25'),
+        completed: false,
+      },
+      {
+        id: 'task-16',
+        name: 'подумать',
+        description: 'Перевести до 25 числа',
+        tags: ['финансы'],
+        createdDate: new Date('2024-01-15'),
+        endDate: new Date('2024-01-25'),
+        completed: false,
+      },
+      {
+        id: 'task-17',
+        name: 'Резервное копирование',
+        description: 'Сделать бэкап сервера',
+        tags: ['техника'],
+        createdDate: new Date('2024-01-16'),
+        endDate: new Date('2024-01-23'),
+        completed: true,
+      },
+    ],
+  }
 ];

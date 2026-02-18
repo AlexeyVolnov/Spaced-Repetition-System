@@ -7,6 +7,8 @@ import {LuArrowLeftFromLine, LuArrowRightFromLine} from 'react-icons/lu';
 import {cl} from '@/shared/utils/classNames';
 import {FiPlus} from 'react-icons/fi';
 import ExpandCategory from '@/features/ExpandCategory/ui/ExpandCategory';
+import {Link} from 'react-router';
+import {Paths} from '@/shared/config/routes';
 
 interface ISidebarProps {
 }
@@ -25,10 +27,12 @@ const Sidebar: FC<ISidebarProps> = ({}) => {
     <div className={cl(s.sidebar, {[s.minimizeSidebar]: minimizeSidebarToggle})}>
       <div className={s.sidebarContent}>
         <div className={s.headContent}>
-          <button className={s.createTask}>
-            <FiPlus/>
-            <p>Создать задачу</p>
-          </button>
+          <Link to={Paths.createTask}>
+            <button className={s.createTask}>
+              <FiPlus/>
+              <p>Создать задачу</p>
+            </button>
+          </Link>
           <div onClick={minimizeSidebarHandler} className={s.minimizeSidebarButton}>
             {minimizeSidebarToggle
               ? <LuArrowRightFromLine/>
@@ -58,9 +62,14 @@ const Sidebar: FC<ISidebarProps> = ({}) => {
         </ul>
         {MOCK_tags.length && <ul className={s.Tags}>
           {MOCK_tags.map(({name, color, counter}) =>
-            <li key={name}><IoMdArrowDropright/>
-              <p>{color} <span>{name} ({counter})</span></p>
-            </li>)}
+            <Link
+              to={Paths.viewTasksByTags.replace(':TagName', name)}
+              key={name}>
+              <li><IoMdArrowDropright/>
+                <p>{color} <span>{name} ({counter})</span></p>
+              </li>
+            </Link>
+          )}
         </ul>}
       </div>
       <div className={s.footer}>
