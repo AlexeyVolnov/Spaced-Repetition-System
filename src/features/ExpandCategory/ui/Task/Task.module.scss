@@ -3,11 +3,11 @@
   align-items: center;
   justify-content: space-between;
   padding-bottom: 7px;
-  transition: color .1s ease;
+  transition: color 0.1s ease;
 
   &:hover {
     color: var(--color-secondary);
-    transition: color .1s ease;
+    transition: color 0.1s ease;
   }
 
   .additional {

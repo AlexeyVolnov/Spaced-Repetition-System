@@ -1,11 +1,9 @@
-import {RouteProps} from 'react-router';
-import {JSX} from 'react';
+import { RouteProps } from 'react-router';
+import { JSX } from 'react';
 import CreateTaskWindow from '@/features/CreateTaskWindow';
 import EditTaskWindow from '@/features/EditTaskWindow';
 import ViewTasksByCategory from '@/features/ViewTasksByCategory';
 import ViewTasksByTags from '@/features/ViewTasksByTags';
-
-
 
 export const Paths = {
   root: '/',
@@ -16,31 +14,31 @@ export const Paths = {
 } as const;
 
 type MappedType<T> = {
-  [key in keyof T]:{
-     path: T[key],
-     element:JSX.Element,
-  } & Partial<RouteProps>
-}
+  [key in keyof T]: {
+    path: T[key];
+    element: JSX.Element;
+  } & Partial<RouteProps>;
+};
 
-export const routesConfig:MappedType<typeof Paths> = {
-  root:{
+export const routesConfig: MappedType<typeof Paths> = {
+  root: {
     path: Paths.root,
-    element: <CreateTaskWindow/>,
+    element: <CreateTaskWindow />,
   },
   editTask: {
     path: Paths.editTask,
-    element: <EditTaskWindow/>,
+    element: <EditTaskWindow />,
   },
   viewTasksByCategory: {
     path: Paths.viewTasksByCategory,
-    element: <ViewTasksByCategory/>,
+    element: <ViewTasksByCategory />,
   },
   viewTasksByTags: {
     path: Paths.viewTasksByTags,
-    element: <ViewTasksByTags/>,
+    element: <ViewTasksByTags />,
   },
   createTask: {
     path: Paths.createTask,
-    element: <CreateTaskWindow/>,
-  }
-}
+    element: <CreateTaskWindow />,
+  },
+};

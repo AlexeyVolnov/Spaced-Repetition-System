@@ -3,7 +3,6 @@ export enum EnumThemes {
   DARK = 'dark',
 }
 
-
 export interface IThemesContext {
   themeApp: EnumThemes;
   toggleThemeApp: (theme: EnumThemes) => void;

@@ -1,21 +1,17 @@
-import {FC, Suspense} from 'react';
-import s from './ContentRouter.module.scss';
-import {routesConfig} from '@/shared/config/routes';
-import {Route, Routes} from 'react-router';
+import { FC, Suspense } from 'react';
+import { Route, Routes } from 'react-router';
+import { routesConfig } from '@/shared/config/routes';
 
-interface IContentRouterProps {
-}
-
-const ContentRouter: FC<IContentRouterProps> = ({}) => {
-  return (
-    <Suspense>
-      <Routes>
-        {Object.values(routesConfig).map((props)=>
-          <Route key={props.path} {...props}></Route>
-        )}
-      </Routes>
-    </Suspense>
-  );
-};
+const ContentRouter: FC = () => (
+  <Suspense>
+    <Routes>
+      {Object.values(routesConfig).map(
+        (props: (typeof routesConfig)[keyof typeof routesConfig]) => (
+          <Route key={props.path} {...props} />
+        )
+      )}
+    </Routes>
+  </Suspense>
+);
 
 export default ContentRouter;

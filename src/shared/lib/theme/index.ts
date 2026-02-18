@@ -1,4 +1,4 @@
-import {useTheme} from './useTheme';
-import {EnumThemes} from './types';
+import { useTheme } from './useTheme';
+import { EnumThemes } from './types';
 
-export {useTheme, EnumThemes};
+export { useTheme, EnumThemes };

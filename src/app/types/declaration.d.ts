@@ -1,20 +1,19 @@
 declare module '*.scss' {
-  const content: {[className: string]: string};
+  const content: { [className: string]: string };
   export default content;
 }
 
 declare module '*.sass' {
-  const content: {[className: string]: string};
+  const content: { [className: string]: string };
   export default content;
 }
 
-
 declare module '*.svg' {
-  import {FC, SVGProps} from 'react';
+  import { FC, SVGProps } from 'react';
+
   const SVG: FC<SVGProps<SVGSVGElement>>;
   export default SVG;
 }
-
 
 declare module '*.png' {
   const content: string;

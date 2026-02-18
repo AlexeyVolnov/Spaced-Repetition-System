@@ -1,19 +1,17 @@
 @use '@/shared/styles/mixins' as adaptiv;
 
 :root {
-  --font--size--base: #{adaptiv.adaptiv(16,12)};
-  --font--size--title: #{adaptiv.adaptiv(32,20)};
-  --font--size--subtitle: #{adaptiv.adaptiv(24,16)};
-  --font--size--text: #{adaptiv.adaptiv(16,12)};
+  --font--size--base: #{adaptiv.adaptiv(16, 12)};
+  --font--size--title: #{adaptiv.adaptiv(32, 20)};
+  --font--size--subtitle: #{adaptiv.adaptiv(24, 16)};
+  --font--size--text: #{adaptiv.adaptiv(16, 12)};
   --font--family--base: 'Consolas', sans-serif;
   --font--line--height--base: 16px;
 
-
   //--Blocks
   --header--height: 80px;
-  --sidebar--width: #{adaptiv.adaptiv(370,200)};
-  --sidebar--width-collapsed: #{adaptiv.adaptiv(80,60)};
-
+  --sidebar--width: #{adaptiv.adaptiv(370, 200)};
+  --sidebar--width-collapsed: #{adaptiv.adaptiv(80, 60)};
 
   // Состояния задач (Jira стиль)
   --color-todo: #6b778c;
@@ -40,7 +38,6 @@
   --gradient-primary: linear-gradient(135deg, #0c66e4 0%, #6b47d8 100%);
   --gradient-success: linear-gradient(135deg, #22a06b 0%, #4bce97 100%);
   --gradient-warning: linear-gradient(135deg, #f5b041 0%, #f8c25f 100%);
-
 
   // Типографика
   --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
@@ -69,7 +66,6 @@
   --z-index-popover: 1060;
   --z-index-tooltip: 1070;
 
-
   // Анимация
   --transition-fast: 0.15s ease;
   --transition-base: 0.2s ease;
@@ -93,16 +89,11 @@
       background-position: 0% 50%;
     }
   }
-
-
 }
 
 // Темная версия градиентов
-[data-theme="dark"] {
+[data-theme='dark'] {
   --gradient-primary: linear-gradient(135deg, #579dff 0%, #9f8fef 100%);
   --gradient-success: linear-gradient(135deg, #4bce97 0%, #6cc9d4 100%);
   --gradient-warning: linear-gradient(135deg, #f8c25f 0%, #f87462 100%);
 }
-
-
-

@@ -1,6 +1,6 @@
-import {ICategoryTasks} from './types';
+import { ICategoryTasks } from './types';
 
-export const MOCK_tasksCategories: ICategoryTasks[] = [
+export const MOCK_TASKS_CATEGORIES: ICategoryTasks[] = [
   {
     id: 'all-tasks',
     countTasks: 15,
@@ -130,7 +130,7 @@ export const MOCK_tasksCategories: ICategoryTasks[] = [
         completed: false,
         createdDate: new Date('2024-01-16'),
         endDate: null,
-      }
+      },
     ],
   },
   {
@@ -264,5 +264,5 @@ export const MOCK_tasksCategories: ICategoryTasks[] = [
         completed: true,
       },
     ],
-  }
+  },
 ];

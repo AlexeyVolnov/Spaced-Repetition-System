@@ -1,15 +1,12 @@
-import type {FC} from 'react';
-import s from './ViewTasksByCategory.module.scss';
-import {useParams} from 'react-router';
+import type { FC } from 'react';
+import { useParams } from 'react-router';
 
-interface IViewAllTasksByCategoriesProps {
-}
-
-const ViewTasksByCategory: FC<IViewAllTasksByCategoriesProps> = ({}) => {
+const ViewTasksByCategory: FC = () => {
   const params = useParams();
   return (
     <div>
-      ViewTasksByCategory {params.CategoryName}
+      ViewTasksByCategory
+      {params.CategoryName}
     </div>
   );
 };

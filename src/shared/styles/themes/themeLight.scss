@@ -1,4 +1,4 @@
-.app[data-theme="light"] {
+.app[data-theme='light'] {
   // Основные акценты
   --color-primary: #0c66e4; // Ярко-синий (Jira новый)
   --color-primary-light: #e9f2ff; // Светло-синий для фона
@@ -81,9 +81,12 @@
   --color-tooltip-error: #ae2a1f;
   --color-tooltip-info: #2c6199;
 
-
   --gradient-brand: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
-  --gradient-brand-hover: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-secondary-dark) 100%);
+  --gradient-brand-hover: linear-gradient(
+    135deg,
+    var(--color-primary-dark) 0%,
+    var(--color-secondary-dark) 100%
+  );
 
   // Акцентные градиенты
   --gradient-success: linear-gradient(135deg, var(--color-success) 0%, var(--color-tertiary) 100%);
@@ -99,7 +102,7 @@
   --gradient-category-5: linear-gradient(135deg, #b1e1e2 0%, #e3dfba 100%);
 
   // Премиум/особые градиенты
-  --gradient-premium: linear-gradient(135deg, #4158D0 0%, #000000 20%, #C850C0 46%, #000000 100%);
+  --gradient-premium: linear-gradient(135deg, #4158d0 0%, #000000 20%, #c850c0 46%, #000000 100%);
   --gradient-sunset: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
   --gradient-ocean: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
 }

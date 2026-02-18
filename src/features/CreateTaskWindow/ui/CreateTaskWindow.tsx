@@ -1,15 +1,6 @@
-import type {FC} from 'react';
+import type { FC } from 'react';
 import s from './CreateTaskWindow.module.scss';
 
-interface ICreateTaskWindowProps {
-}
-
-const CreateTaskWindow: FC<ICreateTaskWindowProps> = ({}) => {
-  return (
-    <div className={s.createTaskWindow}>
-     окно создания задачи
-    </div>
-  );
-};
+const CreateTaskWindow: FC = () => <div className={s.createTaskWindow}>окно создания задачи</div>;
 
 export default CreateTaskWindow;

@@ -1,6 +1,6 @@
-import {ITag} from '@/entities/Tag';
+import { ITag } from '@/entities/Tag';
 
-export const MOCK_tags: ITag[] = [
+export const MOCK_TAGS: ITag[] = [
   {
     name: 'Срочно',
     color: '🔴',

@@ -2,7 +2,7 @@
   $addSize: $pcSize - $mobSize;
   $maxWidth: $maxWidth - 320;
   $font-size: calc(#{$mobSize + px} + #{$addSize} * ((100vw - #{$minWidth + px}) / #{$maxWidth}));
-  @return clamp(#{$mobSize + px}, $font-size, #{$pcSize + px})
+  @return clamp(#{$mobSize + px}, $font-size, #{$pcSize + px});
 }
 
 @mixin gradient-text($gradient, $animation: false) {
@@ -16,7 +16,6 @@
     animation: gradient $animation ease infinite;
   }
 }
-
 
 @keyframes gradient {
   0% {

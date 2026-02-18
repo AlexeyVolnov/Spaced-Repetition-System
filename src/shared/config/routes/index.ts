@@ -1,4 +1,3 @@
-import {Paths,routesConfig}  from './routeConfig';
+import { Paths, routesConfig } from './routeConfig';
 
-export {Paths,routesConfig};
-
+export { Paths, routesConfig };
