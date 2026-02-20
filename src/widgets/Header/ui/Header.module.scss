@@ -1,9 +1,8 @@
-@use '@/shared/styles/mixins' as s;
+@use "@/shared/styles/mixins" as s;
 
 .header {
   background-color: var(--color-bg-primary);
-  height: 55px;
-  grid-column: 1/-1;
+  min-height: 60px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -18,7 +17,6 @@
       font-weight: 500;
       text-shadow: 1px 1px 10px var(--color-text-tertiary);
       background-size: 300% 100%;
-      -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
       animation: gradient 3s ease infinite;

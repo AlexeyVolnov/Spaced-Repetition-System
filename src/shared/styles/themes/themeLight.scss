@@ -1,13 +1,11 @@
-.app[data-theme='light'] {
+.app[data-theme="light"] {
   // Основные акценты
   --color-primary: #0c66e4; // Ярко-синий (Jira новый)
   --color-primary-light: #e9f2ff; // Светло-синий для фона
   --color-primary-dark: #0052cc; // Темно-синий (hover/active)
-
   --color-secondary: #6b47d8; // Фиолетовый
   --color-secondary-light: #f0e9ff;
   --color-secondary-dark: #4f2d9e;
-
   --color-tertiary: #00b8d9; // Бирюзовый (третичный)
   --color-tertiary-light: #e6fcff;
   --color-tertiary-dark: #008da6;
@@ -16,29 +14,26 @@
   --color-success: #22a06b; // Зеленый
   --color-success-light: #e3f1e6;
   --color-success-dark: #1a7f55;
-
   --color-warning: #f5b041; // Оранжевый
   --color-warning-light: #fff3e0;
   --color-warning-dark: #c67c1e;
-
   --color-error: #c9372c; // Красный
   --color-error-light: #ffebe6;
   --color-error-dark: #ae2a1f;
-
   --color-info: #3b7fc4; // Голубой
   --color-info-light: #e6f0ff;
   --color-info-dark: #2c6199;
 
   // Фоны
-  --color-bg-primary: #ffffff; // Основной фон
+  --color-bg-primary: #fff; // Основной фон
   --color-bg-secondary: #f7f8f9; // Вторичный фон (сайдбар)
   --color-bg-tertiary: #f1f2f4; // Третичный фон (хедер таблиц)
-  --color-bg-elevated: #ffffff; // Карточки, модалки
-  --color-bg-input: #ffffff; // Поля ввода
+  --color-bg-elevated: #fff; // Карточки, модалки
+  --color-bg-input: #fff; // Поля ввода
   --color-bg-tooltip: #e7e4e4; // Тулупы
 
   // Поверхности
-  --color-surface: #ffffff; // Карточки, панели
+  --color-surface: #fff; // Карточки, панели
   --color-surface-hover: #f1f2f4; // Ховер карточек
   --color-surface-active: #e9e9ed; // Активное состояние
   --color-surface-selected: #e9f2ff; // Выделенный элемент
@@ -54,39 +49,37 @@
   --color-text-secondary: #5e6c84; // Вторичный текст
   --color-text-tertiary: #7a869a; // Третичный текст (подписи)
   --color-text-disabled: #a1abb8; // Неактивный текст
-  --color-text-inverse: #ffffff; // Текст на темном фоне
+  --color-text-inverse: #fff; // Текст на темном фоне
   --color-text-link: #0c66e4; // Ссылки
 
   // Кнопки
   --color-button-primary: #0c66e4;
   --color-button-primary-hover: #0055b3;
   --color-button-primary-active: #004999;
-
   --color-button-secondary: #f1f2f4;
   --color-button-secondary-hover: #e9e9ed;
   --color-button-secondary-active: #dfe1e6;
-
   --color-button-danger: #c9372c;
   --color-button-danger-hover: #ae2a1f;
 
   // Тени
-  --shadow-sm: 0 1px 3px rgba(9, 30, 66, 0.13);
-  --shadow-md: 0 4px 8px rgba(9, 30, 66, 0.1);
-  --shadow-lg: 0 8px 16px rgba(9, 30, 66, 0.08);
-  --shadow-elevated: 0 12px 24px rgba(9, 30, 66, 0.12);
+  --shadow-sm: 0 1px 3px rgb(9 30 66 / 13%);
+  --shadow-md: 0 4px 8px rgb(9 30 66 / 10%);
+  --shadow-lg: 0 8px 16px rgb(9 30 66 / 8%);
+  --shadow-elevated: 0 12px 24px rgb(9 30 66 / 12%);
 
   // Цвета для тултипов
   --color-tooltip-success: #1a7f55;
   --color-tooltip-warning: #c67c1e;
   --color-tooltip-error: #ae2a1f;
   --color-tooltip-info: #2c6199;
-
   --gradient-brand: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
-  --gradient-brand-hover: linear-gradient(
-    135deg,
-    var(--color-primary-dark) 0%,
-    var(--color-secondary-dark) 100%
-  );
+  --gradient-brand-hover:
+    linear-gradient(
+      135deg,
+      var(--color-primary-dark) 0%,
+      var(--color-secondary-dark) 100%
+    );
 
   // Акцентные градиенты
   --gradient-success: linear-gradient(135deg, var(--color-success) 0%, var(--color-tertiary) 100%);
@@ -102,7 +95,7 @@
   --gradient-category-5: linear-gradient(135deg, #b1e1e2 0%, #e3dfba 100%);
 
   // Премиум/особые градиенты
-  --gradient-premium: linear-gradient(135deg, #4158d0 0%, #000000 20%, #c850c0 46%, #000000 100%);
+  --gradient-premium: linear-gradient(135deg, #4158d0 0%, #000 20%, #c850c0 46%, #000 100%);
   --gradient-sunset: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
   --gradient-ocean: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
 }

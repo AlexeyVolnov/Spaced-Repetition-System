@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "stylelint-config-standard-scss"
+  ],
+  "rules": {
+    "custom-property-pattern": "^[a-z][a-zA-Z0-9-]+$",
+    "selector-class-pattern": "^[A-Z][a-zA-Z0-9]+$|^[a-z][a-zA-Z0-9-]+$",
+    "selector-max-specificity": "0,4,2",
+    "declaration-empty-line-before": null,
+    "shorthand-property-no-redundant-values": null,
+    "selector-max-compound-selectors": 4,
+    "scss/selector-no-redundant-nesting-selector": true,
+    "scss/dollar-variable-pattern": "^[a-z][a-zA-Z0-9]+$",
+    "scss/at-mixin-pattern": "^[a-z][a-zA-Z0-9]+$"
+  }
+}

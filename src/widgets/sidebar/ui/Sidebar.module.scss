@@ -40,6 +40,7 @@
       }
 
       .minimizeSidebarButton {
+        background-color: inherit;
         display: flex;
         align-items: center;
         font-size: 28px;
@@ -94,7 +95,7 @@
   overflow: hidden;
   min-width: 60px;
   transition: max-width 0.3s ease-in-out;
-  padding: 5px 5px 10px 5px;
+  padding: 5px 5px 10px;
 
   .headContent {
     flex-direction: column-reverse;

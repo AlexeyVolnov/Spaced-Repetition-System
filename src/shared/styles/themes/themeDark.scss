@@ -1,13 +1,11 @@
-.app[data-theme='dark'] {
+.app[data-theme="dark"] {
   // Основные акценты (немного приглушеннее для глаз)
   --color-primary: #579dff; // Светло-синий
   --color-primary-light: #09326c; // Темно-синий фон
   --color-primary-dark: #85b8ff; // Еще светлее для hover
-
   --color-secondary: #9f8fef; // Светло-фиолетовый
   --color-secondary-light: #382e5c;
   --color-secondary-dark: #b8acf2;
-
   --color-tertiary: #6cc9d4; // Светло-бирюзовый
   --color-tertiary-light: #1f4a54;
   --color-tertiary-dark: #9dd9e0;
@@ -16,15 +14,12 @@
   --color-success: #4bce97; // Мятный зеленый
   --color-success-light: #1f3b32;
   --color-success-dark: #7ee2b8;
-
   --color-warning: #f8c25f; // Теплый желтый
   --color-warning-light: #45341b;
   --color-warning-dark: #fddc8c;
-
   --color-error: #f87462; // Коралловый
   --color-error-light: #4c2220;
   --color-error-dark: #ff9c8f;
-
   --color-info: #5f9eff; // Голубой
   --color-info-light: #1f3a5f;
   --color-info-dark: #9ec7ff;
@@ -61,20 +56,17 @@
   --color-button-primary: #579dff;
   --color-button-primary-hover: #85b8ff;
   --color-button-primary-active: #9ec7ff;
-
   --color-button-secondary: #353544;
   --color-button-secondary-hover: #40404f;
   --color-button-secondary-active: #4a4a5c;
-
   --color-button-danger: #f87462;
   --color-button-danger-hover: #ff9c8f;
 
   // Тени (в темной теме более мягкие)
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.5);
-  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.6);
-  --shadow-elevated: 0 12px 24px rgba(0, 0, 0, 0.7);
-
+  --shadow-sm: 0 1px 3px rgb(0 0 0 / 40%);
+  --shadow-md: 0 4px 8px rgb(0 0 0 / 50%);
+  --shadow-lg: 0 8px 16px rgb(0 0 0 / 60%);
+  --shadow-elevated: 0 12px 24px rgb(0 0 0 / 70%);
   --gradient-brand: linear-gradient(135deg, #85b8ff 0%, #b8acf2 100%);
   --gradient-brand-hover: linear-gradient(135deg, #9ec7ff 0%, #d0c4ff 100%);
 
@@ -92,7 +84,7 @@
   --gradient-category-5: linear-gradient(135deg, #81ecec 0%, #b0e0e6 100%);
 
   // Премиум/особые градиенты (ярче, насыщеннее)
-  --gradient-premium: linear-gradient(135deg, #9f7aea 0%, #ffffff 20%, #ed64a6 70%, #ffffff 100%);
+  --gradient-premium: linear-gradient(135deg, #9f7aea 0%, #fff 20%, #ed64a6 70%, #fff 100%);
   --gradient-sunset: linear-gradient(135deg, #fc8181 0%, #fbbf6e 100%);
   --gradient-ocean: linear-gradient(135deg, #5f9eff 0%, #6cc9d4 100%);
 }

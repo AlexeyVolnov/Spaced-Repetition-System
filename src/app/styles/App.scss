@@ -1,11 +1,10 @@
-@use '@/shared/styles/reset';
-@use '@/shared/styles/variables';
-@use '@/shared/styles/mixins';
-
-@use '@/shared/styles/themes/themeDark';
-@use '@/shared/styles/themes/themeLight';
+@use "@/shared/styles/reset";
+@use "@/shared/styles/variables";
+@use "@/shared/styles/mixins";
+@use "@/shared/styles/themes/themeDark";
+@use "@/shared/styles/themes/themeLight";
 
 * {
   box-sizing: border-box;
-  font-family: 'Verdana', sans-serif;
+  font-family: Verdana, sans-serif;
 }

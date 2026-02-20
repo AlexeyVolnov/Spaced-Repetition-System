@@ -2,12 +2,12 @@
   $addSize: $pcSize - $mobSize;
   $maxWidth: $maxWidth - 320;
   $font-size: calc(#{$mobSize + px} + #{$addSize} * ((100vw - #{$minWidth + px}) / #{$maxWidth}));
+
   @return clamp(#{$mobSize + px}, $font-size, #{$pcSize + px});
 }
 
 @mixin gradient-text($gradient, $animation: false) {
   background: $gradient;
-  -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 
@@ -19,12 +19,14 @@
 
 @keyframes gradient {
   0% {
-    background-position: 0% 50%;
+    background-position: 0 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
+
   100% {
-    background-position: 0% 50%;
+    background-position: 0 50%;
   }
 }
