@@ -30,11 +30,11 @@ const ThemeSwitcher: FC = () => {
   }
   const onClickThemeSwitcher = () => toggleThemeApp(theme);
   return (
-    <button type="button" className={cl(s.toggleTheme)} onClick={onClickThemeSwitcher}>
+    <div className={cl(s.toggleTheme)} onClick={onClickThemeSwitcher}>
       <button type="button" className={s.themeSwitcher}>
         <Icon {...iconSettings} />
       </button>
-    </button>
+    </div>
   );
 };
 

@@ -36,6 +36,14 @@
     ],
     "import/extensions": "off",
     "react/jsx-props-no-spreading": "off",
+    "jsx-a11y/control-has-associated-label": "off",
+    "react/self-closing-comp": [
+      "error",
+      {
+        "component": true,
+        "html": false
+      }
+    ],
     "react/require-default-props": "off",
     "@typescript-eslint/no-shadow": "off",
     "max-len": [
@@ -46,9 +54,11 @@
     ],
     "jsx-a11y/no-static-element-interactions": "off",
     "jsx-a11y/no-noninteractive-element-interactions": "off",
+    "react/button-has-type": "off",
     "jsx-a11y/click-events-have-key-events": "off",
     "import/no-extraneous-dependencies": "off",
-    "no-console": "off"
+    "no-console": "off",
+    "react/jsx-boolean-value": "off"
   },
   "settings": {
     "react": {
@@ -61,6 +71,7 @@
     "build",
     "*.config.ts",
     "i18n.ts",
-    "classNames.ts"
+    "classNames.ts",
+    "cypress"
   ]
 }

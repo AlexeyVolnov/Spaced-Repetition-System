@@ -11,18 +11,18 @@ import ExpandCategory from '@/features/ExpandCategory/ui/ExpandCategory';
 import { Paths } from '@/shared/config/routes';
 
 const Sidebar: FC = () => {
-  const [minimizeSidebarToggle, setMinimizeSidebarToggle] = useState(false);
+  const [minimizeSidebar, setMinimizeSidebar] = useState(false);
   const countTasks = MOCK_TASKS_CATEGORIES.reduce(
     (acc, category) => category.tasks.length + acc,
     0
   );
 
   const minimizeSidebarHandler = () => {
-    setMinimizeSidebarToggle(!minimizeSidebarToggle);
+    setMinimizeSidebar(!minimizeSidebar);
   };
 
   return (
-    <div className={cl(s.sidebar, { [s.minimizeSidebar]: minimizeSidebarToggle })}>
+    <div className={cl(s.sidebar, { [s.minimizeSidebar]: minimizeSidebar })}>
       <div className={s.sidebarContent}>
         <div className={s.headContent}>
           <Link to={Paths.createTask}>
@@ -36,7 +36,7 @@ const Sidebar: FC = () => {
             onClick={minimizeSidebarHandler}
             className={s.minimizeSidebarButton}
           >
-            {minimizeSidebarToggle ? <LuArrowRightFromLine /> : <LuArrowLeftFromLine />}
+            {minimizeSidebar ? <LuArrowRightFromLine /> : <LuArrowLeftFromLine />}
           </button>
         </div>
         {MOCK_TASKS_CATEGORIES.length > 0 && (
