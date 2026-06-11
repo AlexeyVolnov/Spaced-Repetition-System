@@ -5,9 +5,9 @@ export function cl(
 ): string {
   return [
     cls,
-    ...additional.filter(Boolean),
     ...Object.entries(mods || {})
       .filter(([_, value]) => value)
       .map(([key]) => key),
-  ].join(' ');
+    ...additional.map(str=>str.trim()).filter(Boolean),
+  ].filter(Boolean).join(' ');
 }
