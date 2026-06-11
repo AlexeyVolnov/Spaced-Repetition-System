@@ -16,7 +16,6 @@
     "baseUrl": "./src",
     "inlineSourceMap": true,
     "downlevelIteration": true,
-   /* "types": ["jest","@testing-library/react", "@testing-library/jest-dom"],*/
     "paths": {
       "@/*": ["./*"]
     }
@@ -26,6 +25,6 @@
       "module": "CommonJS"
     }
   },
-  "include": ["./src/**/*", "**/*.d.ts"],
+  "include": ["./src/**/*", "**/*.d.ts", "cypress"],
   "exclude": ["node_modules", "dist"]
 }

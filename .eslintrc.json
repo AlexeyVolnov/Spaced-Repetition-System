@@ -71,6 +71,7 @@
     "build",
     "*.config.ts",
     "i18n.ts",
-    "classNames.ts"
+    "classNames.ts",
+    "cypress"
   ]
 }
