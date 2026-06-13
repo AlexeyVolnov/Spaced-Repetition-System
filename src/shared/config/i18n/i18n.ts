@@ -1,6 +1,6 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-
+import translationEN from '@/../public/locales/en/translation.json';
 import Backend from 'i18next-http-backend';
 import LanguageDetector from 'i18next-browser-languagedetector';
 // don't want to use this?
@@ -22,10 +22,23 @@ i18n
   .init({
     fallbackLng: 'en',
     debug: process.env.NODE_ENV === 'development',
-
+    ns:['translation'],
+    defaultNS: 'translation',
+    backend:{
+      loadPath: '/locales/{{lng}}/{{ns}}.json'
+    },
     interpolation: {
-      escapeValue: false, // not needed for react as it escapes by default
+      escapeValue: false,
     },
   });
+
+declare module 'i18next' {
+  interface CustomTypeOptions {
+    defaultNS: 'translation';
+    resources: {
+      translation: typeof translationEN;
+    };
+  }
+}
 
 export default i18n;

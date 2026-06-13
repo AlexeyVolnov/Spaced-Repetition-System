@@ -22,9 +22,13 @@
   },
   "plugins": [
     "react",
-    "@typescript-eslint"
+    "@typescript-eslint",
+    "i18next"
   ],
   "rules": {
+    "i18next/no-literal-string": ["error", {
+      "markupOnly": true
+    }],
     "react/react-in-jsx-scope": "off",
     "import/prefer-default-export": "off",
     "react/function-component-definition": [
