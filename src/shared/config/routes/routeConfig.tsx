@@ -1,9 +1,10 @@
 import { RouteProps } from 'react-router';
-import { JSX } from 'react';
-import CreateTaskWindow from '@/features/CreateTaskWindow';
-import EditTaskWindow from '@/features/EditTaskWindow';
-import ViewTasksByCategory from '@/features/ViewTasksByCategory';
+import { JSX, Suspense } from 'react';
 import ViewTasksByTags from '@/features/ViewTasksByTags';
+import { LazyCreateTaskWindow } from '@/features/CreateTaskWindow/LazyCreateTaskWindow';
+import { LazyEditTaskWindow } from '@/features/EditTaskWindow/LazyEditTaskWindow';
+import { LazyViewTasksByCategory } from '@/features/ViewTasksByCategory/LazyViewTasksByCategory';
+import Loaders from '@/shared/ui/Loaders/Loaders';
 
 export const Paths = {
   root: '/',
@@ -13,25 +14,37 @@ export const Paths = {
   viewTasksByTags: '/view-tasks-by-tags/:TagName',
 } as const;
 
-type MappedType<T> = {
-  [key in keyof T]: {
-    path: T[key];
+type RouteConfig = {
+  [key in keyof typeof Paths]: {
+    path: (typeof Paths)[key];
     element: JSX.Element;
   } & Partial<RouteProps>;
 };
 
-export const routesConfig: MappedType<typeof Paths> = {
+export const routesConfig: RouteConfig = {
   root: {
     path: Paths.root,
-    element: <CreateTaskWindow />,
+    element: (
+      <Suspense fallback={<Loaders />}>
+        <LazyCreateTaskWindow />
+      </Suspense>
+    ),
   },
   editTask: {
     path: Paths.editTask,
-    element: <EditTaskWindow />,
+    element: (
+      <Suspense fallback={<Loaders />}>
+        <LazyEditTaskWindow />
+      </Suspense>
+    ),
   },
   viewTasksByCategory: {
     path: Paths.viewTasksByCategory,
-    element: <ViewTasksByCategory />,
+    element: (
+      <Suspense fallback={<Loaders />}>
+        <LazyViewTasksByCategory />
+      </Suspense>
+    ),
   },
   viewTasksByTags: {
     path: Paths.viewTasksByTags,
@@ -39,6 +52,10 @@ export const routesConfig: MappedType<typeof Paths> = {
   },
   createTask: {
     path: Paths.createTask,
-    element: <CreateTaskWindow />,
+    element: (
+      <Suspense fallback={<Loaders />}>
+        <LazyCreateTaskWindow />
+      </Suspense>
+    ),
   },
 };

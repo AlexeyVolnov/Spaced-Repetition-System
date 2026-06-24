@@ -7,8 +7,9 @@ interface INotFoundPageProps {}
 const NotFoundPage: FC<INotFoundPageProps> = ({}) => {
   const { t, i18n } = useTranslation();
   return (
-    <div>
+    <div className={s.notFoundPage}>
       <div
+        className={s.content}
         onClick={() => {
           i18n.changeLanguage(i18n.language === 'en' ? 'ru' : 'en');
         }}

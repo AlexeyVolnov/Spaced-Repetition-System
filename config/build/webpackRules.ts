@@ -20,7 +20,7 @@ export function buildModuleOptions(mode: TModeBuilds): ModuleOptions {
 
   const fileLoader = {
     test: /\.(png|jpg|gif|eot|ttf|woff|woff2)$/,
-    type: 'asset/resource'
+    type: 'asset/resource',
   };
 
   function scssModuleLoader(mode: TModeBuilds): RuleSetRule {
@@ -75,12 +75,12 @@ export function buildModuleOptions(mode: TModeBuilds): ModuleOptions {
 
   if (mode === 'development') {
     return {
-      rules: [scssModuleLoader(mode), tsLoader, svgLoader,fileLoader],
+      rules: [scssModuleLoader(mode), tsLoader, svgLoader, fileLoader],
     } as ModuleOptions;
   }
   if (mode === 'production') {
     return {
-      rules: [scssModuleLoader(mode), tsLoader, svgLoader,fileLoader],
+      rules: [scssModuleLoader(mode), tsLoader, svgLoader, fileLoader],
     } as ModuleOptions;
   }
 
