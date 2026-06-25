@@ -7,7 +7,6 @@ import {TModeBuilds} from './webpackTypes';
 import miniCssExtractPlugin from 'mini-css-extract-plugin';
 
 
-
 export function buildPlugins(mode: TModeBuilds): WebpackPluginInstance[] {
   const isDev = mode === 'development';
   const htmlWebpackPlugin = new HtmlWebpackPlugin({template: path.resolve(__dirname, 'template', 'index.html')});
@@ -40,29 +39,19 @@ export function buildPlugins(mode: TModeBuilds): WebpackPluginInstance[] {
   const miniCssPlugin = new miniCssExtractPlugin({
     filename: `style.${isDev ? '' : '[contenthash]'}.css`,
   });
-
+  const plugins = [];
   if (mode === 'development') {
     if (process.env.BUILD_DEV === 'true') {
-      return [
-        htmlWebpackPlugin,
-        definePlugin,
-        miniCssPlugin,
-      ];
+      plugins.push(miniCssPlugin);
     }
-    return [
-      htmlWebpackPlugin,
-      definePlugin,
-    ];
   }
 
   if (mode === 'production') {
-    return [
-      htmlWebpackPlugin,
-      miniCssPlugin,
-      definePlugin,
-      progressPlugin,
-      bundleAnalyzerPlugin,
-    ];
+    plugins.push(miniCssPlugin);
+    plugins.push(progressPlugin);
   }
-  return []
+  plugins.push(htmlWebpackPlugin);
+  plugins.push(definePlugin);
+  plugins.push(bundleAnalyzerPlugin);
+  return plugins;
 }
