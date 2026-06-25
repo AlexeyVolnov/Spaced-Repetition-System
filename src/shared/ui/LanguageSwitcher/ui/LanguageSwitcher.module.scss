@@ -1,0 +1,15 @@
+.languageSwitcher{
+  display: flex;
+  padding-bottom: 5px;
+  background-color: var(--color-bg-secondary);
+  border-radius: 5px;
+
+  .changeLanguagesButton{
+    padding: 7px;
+    color: var(--color-text-primary);
+    background-color: inherit;
+    cursor: pointer;
+    margin: 0;
+
+  }
+}
