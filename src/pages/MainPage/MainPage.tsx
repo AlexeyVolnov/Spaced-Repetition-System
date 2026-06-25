@@ -3,6 +3,7 @@ import s from './MainPage.module.scss';
 import Sidebar from '@/widgets/Sidebar';
 import Header from '@/widgets/Header';
 import Content from '@/widgets/Content';
+import { ErrorBoundary } from '@/app/ErrorBoundary';
 
 const MainPage: FC = () => {
   useEffect(() => {
@@ -21,7 +22,9 @@ const MainPage: FC = () => {
       <Header />
       <div className={s.middle}>
         <Sidebar />
-        <Content />
+        <ErrorBoundary>
+          <Content />
+        </ErrorBoundary>
       </div>
     </div>
   );

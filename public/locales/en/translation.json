@@ -1,3 +1,5 @@
 {
-  "notFoundPage": "not found Page"
+  "notFoundPage": "not found Page",
+  "обновить страницу": "reload Page",
+  "Произошла непредвиденная ошибка": "An unexpected error occurred"
 }
