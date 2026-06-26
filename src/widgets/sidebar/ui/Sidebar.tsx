@@ -3,6 +3,7 @@ import { IoMdArrowDropright } from 'react-icons/io';
 import { LuArrowLeftFromLine, LuArrowRightFromLine } from 'react-icons/lu';
 import { FiPlus } from 'react-icons/fi';
 import { Link } from 'react-router';
+import { useTranslation } from 'react-i18next';
 import s from './Sidebar.module.scss';
 import { MOCK_TAGS } from '@/entities/Tag/';
 import { MOCK_TASKS_CATEGORIES } from '@/entities/task';
@@ -12,6 +13,7 @@ import { Paths } from '@/shared/config/routes';
 
 const Sidebar: FC = () => {
   const [minimizeSidebar, setMinimizeSidebar] = useState(false);
+  const { t } = useTranslation();
   const countTasks = MOCK_TASKS_CATEGORIES.reduce(
     (acc, category) => category.tasks.length + acc,
     0
@@ -22,7 +24,7 @@ const Sidebar: FC = () => {
   };
 
   return (
-    <div className={cl(s.sidebar, { [s.minimizeSidebar]: minimizeSidebar })}>
+    <div data-testid="sidebar" className={cl(s.sidebar, { [s.minimizeSidebar]: minimizeSidebar })}>
       <div className={s.sidebarContent}>
         <div className={s.headContent}>
           <Link to={Paths.createTask}>
@@ -33,6 +35,7 @@ const Sidebar: FC = () => {
           </Link>
           <button
             type="button"
+            data-testid="buttonToggle"
             onClick={minimizeSidebarHandler}
             className={s.minimizeSidebarButton}
           >
@@ -97,11 +100,11 @@ const Sidebar: FC = () => {
       </div>
       <div className={s.footer}>
         <p>
-          <span>Синхронизировано:</span>
+          <span>{t('Синхронизировано')}:</span>
           <span>{new Date().toLocaleTimeString()}</span>
         </p>
         <p>
-          <span>Задач на сегодня:</span>
+          <span>{t('Задач на сегодня')}:</span>
           <span>{countTasks}</span>
         </p>
       </div>

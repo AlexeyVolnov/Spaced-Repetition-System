@@ -1,5 +1,8 @@
 {
   "notFoundPage": "not found Page",
   "обновить страницу": "reload Page",
-  "Произошла непредвиденная ошибка": "An unexpected error occurred"
+  "Произошла непредвиденная ошибка": "An unexpected error occurred",
+  "окно создания задачи": "окно создания задачи",
+  "Синхронизировано": "Synchronized",
+  "Задач на сегодня": "Tasks for today"
 }

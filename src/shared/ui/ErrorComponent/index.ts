@@ -1,2 +1,3 @@
 import ErrorComponent from './ui/ErrorComponent';
-export {ErrorComponent}
+
+export { ErrorComponent };

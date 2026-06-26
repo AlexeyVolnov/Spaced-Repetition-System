@@ -16,7 +16,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, State> {
     this.state = { hasError: false };
   }
 
-  static getDerivedStateFromError(_error: Error) {
+  static getDerivedStateFromError() {
     // Update state so the next render will show the fallback UI.
     return { hasError: true };
   }
@@ -27,11 +27,11 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, State> {
   }
 
   render() {
-    if (this.state.hasError) {
-      // You can render any custom fallback UI
-      return this.props.fallback || <ErrorComponent/> ;
+    const { hasError } = this.state;
+    const { children, fallback } = this.props;
+    if (hasError) {
+      return fallback || <ErrorComponent />;
     }
-
-    return this.props.children;
+    return children;
   }
 }
