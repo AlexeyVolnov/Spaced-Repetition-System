@@ -49,9 +49,9 @@ export function buildPlugins(mode: TModeBuilds): WebpackPluginInstance[] {
   if (mode === 'production') {
     plugins.push(miniCssPlugin);
     plugins.push(progressPlugin);
+    plugins.push(bundleAnalyzerPlugin);
   }
   plugins.push(htmlWebpackPlugin);
   plugins.push(definePlugin);
-  plugins.push(bundleAnalyzerPlugin);
   return plugins;
 }

@@ -1,5 +1,6 @@
 import 'whatwg-fetch';
 import '@testing-library/jest-dom';
+import { TextEncoder, TextDecoder } from 'util';
 import { server } from '@/shared/api/mocks/server';
 // Мок для matchMedia (нужен для некоторых компонентов)
 Object.defineProperty(window, 'matchMedia', {
@@ -15,6 +16,8 @@ Object.defineProperty(window, 'matchMedia', {
     dispatchEvent: jest.fn(),
   })),
 });
+
+Object.assign(global, { TextDecoder, TextEncoder });
 
 // Включаем MSW перед всеми тестами
 beforeAll(() => server.listen());
