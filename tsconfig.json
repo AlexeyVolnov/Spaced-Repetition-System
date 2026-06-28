@@ -30,7 +30,7 @@
   "include": [
     "./src/**/*",
     "**/*.d.ts",
-    "./cypress",
+    "./cypress"
   ],
   "exclude": [
     "./node_modules",
