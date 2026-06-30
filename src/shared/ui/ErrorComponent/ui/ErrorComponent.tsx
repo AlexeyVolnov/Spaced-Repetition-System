@@ -2,9 +2,7 @@ import type { FC } from 'react';
 import { useTranslation } from 'react-i18next';
 import s from './ErrorComponent.module.scss';
 
-interface IErrorComponentProps {}
-
-const ErrorComponent: FC<IErrorComponentProps> = ({}) => {
+const ErrorComponent: FC = () => {
   const { t } = useTranslation();
   const reloadPage = () => {
     window.location.reload();

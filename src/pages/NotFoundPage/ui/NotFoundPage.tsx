@@ -2,9 +2,7 @@ import type { FC } from 'react';
 import { useTranslation } from 'react-i18next';
 import s from './NotFoundPage.module.scss';
 
-interface INotFoundPageProps {}
-
-const NotFoundPage: FC<INotFoundPageProps> = ({}) => {
+const NotFoundPage: FC = () => {
   const { t, i18n } = useTranslation();
   return (
     <div className={s.notFoundPage}>
