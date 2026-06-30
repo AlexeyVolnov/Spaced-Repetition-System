@@ -1,0 +1,30 @@
+.button {
+  display: block;
+  width: 100px;
+  height: 30px;
+  background-color: inherit;
+
+  button {
+    width: 100%;
+    height: 100%;
+    background-color: inherit;
+  }
+}
+
+.button.small {
+  width: 300px;
+  background-color: var(--color-epic);
+  height: 50px;
+}
+
+.button.min {
+  width: 500px;
+  height: 100px;
+  background-color: var(--color-bug);
+}
+
+.button.max {
+  width: 600px;
+  height: 130px;
+  background-color: var(--color-error);
+}
