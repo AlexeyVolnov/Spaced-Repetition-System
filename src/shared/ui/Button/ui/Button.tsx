@@ -1,16 +1,17 @@
 import type { FC } from 'react';
 import { cl } from '@/shared/utils/classNames';
 import s from './Button.module.scss';
+import { useTranslation } from 'react-i18next';
 
 interface IButtonProps {
   size: 'small' | 'min' | 'max';
 }
 
 const Button: FC<IButtonProps> = ({ size }) => {
+  const {t} = useTranslation();
   return (
     <div className={cl(s.button, {}, [s[size]])}>
-      {/* eslint-disable-next-line i18next/no-literal-string */}
-      <button>кнопка</button>
+      <button>{t('кнопка')}</button>
     </div>
   );
 };

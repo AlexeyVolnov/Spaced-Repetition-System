@@ -16,7 +16,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "storybook": "storybook  dev -p 6006 -c ./config/storybook",
+    "storybook": "storybook  dev -p 6006 -c ./config/storybook --no-open",
     "build-storybook": "storybook build  -c ./config/storybook"
   },
   "private": true,

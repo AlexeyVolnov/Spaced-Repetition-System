@@ -12,7 +12,7 @@ interface IExpandCategoryProps {
 }
 
 const ExpandCategory: FC<IExpandCategoryProps> = ({ category }) => {
-  const [isExpanded, setIsExpanded] = useState(true);
+  const [isExpanded, setIsExpanded] = useState(false);
   const { id, tasks, icon, name } = category;
 
   const expandCategoryHandler: MouseEventHandler<HTMLLIElement> = (e) => {
