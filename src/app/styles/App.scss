@@ -8,3 +8,13 @@
   box-sizing: border-box;
   font-family: Verdana, sans-serif;
 }
+.app{
+  min-height: 100vh;
+}
+.app[data-theme='light']{
+  background-color: black;
+}
+
+.app[data-theme='dark']{
+  background-color: #d3d3d3;
+}

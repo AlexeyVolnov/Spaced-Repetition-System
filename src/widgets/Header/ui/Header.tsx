@@ -1,7 +1,7 @@
 import type { FC } from 'react';
 import s from './Header.module.scss';
 import { ThemeSwitcher } from '@/shared/ui/ThemeSwitcher';
-import UserAvatarMenu from '@/widgets/Header/ui/userAvatarMenu';
+import UserAvatarMenu from './userAvatarMenu';
 import LanguageSwitcher from '@/shared/ui/LanguageSwitcher/ui/LanguageSwitcher';
 
 const Header: FC = () => (

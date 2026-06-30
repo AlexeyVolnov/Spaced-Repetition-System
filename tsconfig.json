@@ -5,7 +5,7 @@
     "target": "ES5",
     "jsx": "react-jsx",
     "module": "ESNext",
-    "moduleResolution": "Node",
+    "moduleResolution": "Bundler",
     "esModuleInterop": true,
     "outDir": "./dist",
     "allowSyntheticDefaultImports": true,
@@ -30,7 +30,8 @@
   "include": [
     "./src/**/*",
     "**/*.d.ts",
-    "./cypress"
+    "./cypress",
+    "./config"
   ],
   "exclude": [
     "./node_modules",
