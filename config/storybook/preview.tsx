@@ -1,8 +1,6 @@
 import type { Preview } from '@storybook/react-webpack5';
-import { Suspense, useEffect } from 'react';
-import i18n from '@/shared/config/i18n/i18n';
-import { I18nextProvider } from 'react-i18next';
 import '@/app/styles/App.scss';
+import { withTheme, withRouter, withI18n } from '@/shared/config/storybook/decorators';
 
 const preview: Preview = {
   parameters: {
@@ -32,25 +30,7 @@ const preview: Preview = {
       },
     },
   },
-  decorators: [
-    (Story, context) => {
-      const { locale } = context.globals;
-      console.log(context);
-      console.log(locale);
-      useEffect(() => {
-        i18n.changeLanguage(locale);
-      }, [locale]);
-      return (
-        <Suspense fallback={<div>loading translations...</div>}>
-          <I18nextProvider i18n={i18n}>
-            <div className="app" data-theme={context.args.theme || 'dark'}>
-              <Story />
-            </div>
-          </I18nextProvider>
-        </Suspense>
-      );
-    },
-  ],
+  decorators: [withRouter, withI18n, withTheme],
 };
 
 export default preview;
