@@ -15,21 +15,63 @@ const config: StorybookConfig = {
     '@storybook/addon-docs',
   ],
   framework: '@storybook/react-webpack5',
-  staticDirs:['../../public'],
+  staticDirs: ['../../public'],
+
   webpackFinal: async (config: webpack.Configuration) => {
     const srcPath = path.resolve(dirname, '..', '..', 'src');
-    // eslint-disable-next-line no-param-reassign
+
+    // Алиас
+
+    /* eslint-disable no-param-reassign */
     config.resolve = config.resolve || {};
-    // eslint-disable-next-line no-param-reassign
     config.resolve.alias = {
       ...config.resolve.alias,
       '@': srcPath,
     };
-    config.module!.rules!.push({
-      test: /\.s[ac]ss$/i,
+
+    // Удаляем встроенное правило для SVG и ставим своё
+    const rules = config.module!.rules!;
+    const svgRuleIndex = rules.findIndex(
+      (rule) =>
+        typeof rule === 'object' &&
+        rule !== null &&
+        'test' in rule &&
+        rule.test instanceof RegExp &&
+        rule.test.test('.svg')
+    );
+    if (svgRuleIndex !== -1) {
+      rules[svgRuleIndex] = {
+        test: /\.svg$/,
+        use: ['@svgr/webpack'],
+      };
+    } else {
+      rules.push({
+        test: /\.svg$/,
+        use: ['@svgr/webpack'],
+      });
+    }
+
+    // Файлы (шрифты, картинки)
+    rules.push({
+      test: /\.(png|jpg|gif|eot|ttf|woff|woff2)$/,
+      type: 'asset/resource',
+    });
+
+    // CSS-модули (.module.scss)
+    rules.push({
+      test: /\.module\.s[ac]ss$/i,
       use: ['style-loader', { loader: 'css-loader', options: cssModulesOptions }, 'sass-loader'],
     });
+
+    // Обычные SCSS (глобальные)
+    rules.push({
+      test: /\.s[ac]ss$/i,
+      exclude: /\.module\.s[ac]ss$/i,
+      use: ['style-loader', 'css-loader', 'sass-loader'],
+    });
+
     return config;
   },
 };
+
 export default config;
